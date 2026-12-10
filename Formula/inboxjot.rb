@@ -1,28 +1,28 @@
 class Inboxjot < Formula
   desc "Command-line interface for the Inboxjot email API"
   homepage "https://inboxjot.com/docs/cli"
-  version "0.2.0"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@inboxjot/cli-darwin-arm64/-/cli-darwin-arm64-0.2.0.tgz"
-      sha256 "15dc6f3616f0130e44ad8ad94903298905eb2c48f2419460d666fd31685e4bbd"
+      url "https://registry.npmjs.org/@inboxjot/cli-darwin-arm64/-/cli-darwin-arm64-0.2.2.tgz"
+      sha256 "3db6b4304ad3aa62d62d9cb308815a96f0c72fe26168f06ef47c527a7756cf3b"
     end
     on_intel do
-      url "https://registry.npmjs.org/@inboxjot/cli-darwin-x64/-/cli-darwin-x64-0.2.0.tgz"
-      sha256 "9b913c2a46d84922c487b10cefd5dbbcb62a24ae82588a03931ef291bd145012"
+      url "https://registry.npmjs.org/@inboxjot/cli-darwin-x64/-/cli-darwin-x64-0.2.2.tgz"
+      sha256 "236eab5e0fe1b14bd5fd4fce2f04cb634141fbde639e86fc54f640061d7137e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@inboxjot/cli-linux-arm64/-/cli-linux-arm64-0.2.0.tgz"
-      sha256 "7fe8a7550b125003c0d4168d33a62e8ca0bb9a834313b907bff310540e465163"
+      url "https://registry.npmjs.org/@inboxjot/cli-linux-arm64/-/cli-linux-arm64-0.2.2.tgz"
+      sha256 "f71f6e80495e499346e58537fac5e2c673b8b2208eb47723297f7c40425a4dd2"
     end
     on_intel do
-      url "https://registry.npmjs.org/@inboxjot/cli-linux-x64/-/cli-linux-x64-0.2.0.tgz"
-      sha256 "6e7132cb0dd92f7b80d2f814775b07ff23211a3b5f2e598906675fdf4933a11a"
+      url "https://registry.npmjs.org/@inboxjot/cli-linux-x64/-/cli-linux-x64-0.2.2.tgz"
+      sha256 "87b867bff489d62e47167a8351edb6f7e799f37435ff10dc572f1475f044ebfe"
     end
   end
 
